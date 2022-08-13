@@ -1,4 +1,5 @@
-## Instalación de erlang
+## Instalación de erlang en Mac
+
 Usando homebrew, instala erlang y rebar3 con el siguiente comando.
 
 `brew update`

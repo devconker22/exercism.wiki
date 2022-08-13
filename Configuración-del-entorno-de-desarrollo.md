@@ -1,9 +1,10 @@
 ## Nano
-### Configuración de colores de lenguajes de programación usando nano
-nano utiliza plantillas según su el lenguaje de programación.
+### Configuración de colores en nano
+
+Nano utiliza plantillas según su lenguaje de programación.
 
 https://github.com/scopatz/nanorc
-puedes usar este repositorio para agregar los lenguajes que necesites a tu entorno de desarrollo nano.
+Puedes usar este repositorio para agregar los lenguajes que necesites a tu entorno de desarrollo nano.
 
 Deben ser agregados en el siguiente directorio en Mac
 `/opt/homebrew/share/nano`

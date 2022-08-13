@@ -8,3 +8,12 @@ https://brew.sh/
 Después únicamente ejecuta el siguiente comando.
 Run: `brew install elixir`
 
+## Documentación de Elixir
+
+Puedes ver la documentación de módulos o funciones entrando a la consola interactiva de elixir `iex` y usando la función `Helper h` pasando como parámetro la función o módulo que quieras ver.
+
+```bash
+iex
+Map |> h
+Map.fetch |> h
+``` 

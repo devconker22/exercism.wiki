@@ -41,3 +41,9 @@ compila y su máquina virtual le proporciona una importante capa
 de abstracción que le dota de la capacidad de manejar y distribuir
 procesos entre nodos de forma totalmente transparente (sin el uso
 de librerías específicas).
+Donde encaja mejor Erlang, al menos desde mi punto de vista, es
+como un lenguaje orientado a la concurrencia. Erlang tiene una gran
+facilidad para la programación distribuida, paralela y concurrente y
+además con mecanismos para la tolerancia a fallos. Fue diseñado
+desde un inicio para ejecutarse de forma ininterrumpida. Esto
+significa que se puede cambiar el código de sus aplicaciones sin detener su ejecución. 

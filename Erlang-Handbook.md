@@ -17,6 +17,7 @@ Dentro de la carpeta del proyecto, ejecuta el siguiente comando para ejecutar la
 rebar3 eunit
 ```
 
+
 # Introducción Erlang
 Para comprender qué es Erlang, debemos entender que se trata de un
 entorno o plataforma de desarrollo completa. Erlang proporciona no solo
@@ -47,3 +48,24 @@ compila y su máquina virtual le proporciona una importante capa
 de abstracción que le dota de la capacidad de manejar y distribuir
 procesos entre nodos de forma totalmente transparente (sin el uso
 de librerías específicas).
+
+## Tipos de datos
+### Atomos
+Los átomos tienen como única finalidad ayudar al programador a
+identificar estructuras, algoritmos y código específico empleando muy
+poca memoria para ello.
+´´´bash
+> is_atom(a4).
+true
+> is_atom(alta_cliente).
+true
+> is_atom(bajaCliente).
+true
+> is_atom(alerta_112).
+true
+> is_atom(false).
+true
+> is_atom('HOLA').
+true
+> is_at
+´´´

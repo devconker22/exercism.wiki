@@ -54,18 +54,130 @@ de librerías específicas).
 Los átomos tienen como única finalidad ayudar al programador a
 identificar estructuras, algoritmos y código específico empleando muy
 poca memoria para ello.
-´´´bash
-> is_atom(a4).
+
+```bash
+> is_atom(a).
 true
-> is_atom(alta_cliente).
+
+> is_atom(1).
+false
+```
+### Números enteros y reales
+
+Sólo existen 2 tipos Integer y Float
+```bash
+> is_integer(1).
 true
-> is_atom(bajaCliente).
+> is_integer(1.0).
+false
+> is_float(1.0).
 true
-> is_atom(alerta_112).
+> is_integer(1_000_000).
 true
-> is_atom(false).
+```
+
+La precisión numerica de erlang sorprendente.
+
+```bash
+> 17482738723*923848728*937373.
+15139891831946638560918312
+```
+
+Es posible expresar números con base 2, 8, 16, etc.
+
+`8#124.`
+`2#1001.`
+`16#1AE3.`
+
+### Variables
+El formato de las variables se inicia con una letra mayúscula, seguida de
+tantas letras, números y subrayados como se necesiten o deseen.
+
+```bash
+> Pi = 3.1415.
+3.1415
+> Telefono = "666555444".
+"666555444"
+> Depuracion = true.
 true
-> is_atom('HOLA').
-true
-> is_at
-´´´
+
+> Base = 2.
+2
+> Altura = 5.2.
+5.2
+> Base * Altura.
+10.4
+```
+
+Si en un momento dado, queremos que Base tenga el valor 3 en lugar del
+valor 2 inicialmente asignado veríamos lo siguiente:
+
+```bash
+> Base = 2.
+2
+> Base = 3.
+** exception error: no match of right hand side value 3
+```
+
+Para efectos de prueba podemos eliminar el valor de una variable con la siguiente función.
+```bash
+> f(Base).
+ok
+> Base = 3.
+3
+```
+
+### Listas
+Las listas en Erlang son vectores de información heterogénea, es decir,
+pueden contener información de distintos tipos, ya sean números,
+átomos, tuplas u otras listas.
+
+```bash
+> [ 1, 2, 3, 4, 5 ].
+[1,2,3,4,5]
+> [ 1, "Hola", 5.0, hola ].
+[1,"Hola",5.0,hola]
+
+> [1,2,3] ++ [4].
+[1,2,3,4].
+> [1,2,3] -- [2].
+[1,3]
+
+```
+Es posible recorrer una lista tomando valores de la cabecera dejando el resto en una sublista
+
+```bash
+> [H|T] = [1,2,3,4].
+[1,2,3,4]
+> H.
+1
+> T.
+[2,3,4]
+> [H1,H2|T2] = [1,2,3,4].
+[1,2,3,4]
+> H1.
+1
+> H2.
+2
+> T2.
+[3,4]
+```
+De esta forma tan sencilla la implementación de los conocidos
+algoritmos de push y pop de inserción y extracción en pilas resultan tan
+triviales como:
+
+```bash
+> Lista = [].
+[]
+> Lista2 = [1|Lista].
+[1]
+> Lista3 = [2|Lista2].
+[2,1]
+> [Extrae|Lista2] = Lista3.
+[2,1]
+> Extrae.
+2
+> Lista2.
+[1]
+```
+

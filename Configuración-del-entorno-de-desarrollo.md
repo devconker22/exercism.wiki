@@ -21,6 +21,9 @@ Ahora podemos leer nuestro código en nano de mejor manera.
 Comandos git para copiar y sincronizar un repo remoto hacia local.
 Se requiere instalar gitflow.
 ```bash
+git remote set-url origin add <url>
+git checkout <nombre-rama>
+git branch -a
 git flow init 
 git branch
 git push --set-upstream origin "branchname"

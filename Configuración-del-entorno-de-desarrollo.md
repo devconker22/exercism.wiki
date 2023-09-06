@@ -19,7 +19,7 @@ Ahora podemos leer nuestro código en nano de mejor manera.
 
 ## Git
 Comandos git para copiar y sincronizar un repo remoto hacia local.
-Se requiere instalar gitflow.
+Se requiere instalar gitflow. [gitflow](https://www.theserverside.com/blog/Coffee-Talk-Java-News-Stories-and-Opinions/Gitflow-Windows-Install-Git-Flow-Installation)
 ```bash
 git remote set-url origin add <url>
 git checkout <nombre-rama>
